@@ -1,1 +1,2 @@
 Commit 1 - Learning Git reset.
+Commit 2 - Understanding soft reset.
